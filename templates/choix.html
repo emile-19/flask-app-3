@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Choix du lieu</title>
+</head>
+<body>
+    <h2>Où voulez-vous recevoir votre commande ?</h2>
+    <form method="POST">
+        <select name="lieu">
+            {% for lieu in lieux %}
+                <option value="{{ lieu }}">{{ lieu }}</option>
+            {% endfor %}
+        </select>
+        <button type="submit">Aller</button>
+    </form>
+</body>
+</html>

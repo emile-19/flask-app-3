@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ lieu }}</title>
+</head>
+<body>
+    <h2>{{ lieu }}</h2>
+
+    {% if error %}
+        <p style="color: red;">{{ error }}</p>
+    {% endif %}
+
+    <form method="POST">
+        <input type="text" name="reponse" placeholder="Votre commande..." required>
+        <button type="submit">Envoyer</button>
+    </form>
+
+    <br>
+    <a href="{{ url_for('choix') }}">Retour au menu</a>
+</body>
+</html>
